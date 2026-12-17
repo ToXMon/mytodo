@@ -1,6 +1,67 @@
 # Native iOS screen-and-voice agent (working title)
 
-Initial state. This branch (`initial-state`) is the untouched baseline and is
-never committed to again. Active work lives on feature branches.
+A native iOS app that watches the screen you choose to share, listens to your voice on-device, and helps you get things done. Simple commands ("scroll down", "stop") run locally with zero model tokens. Everything else goes through a tiered inference gateway built on Surplus Intelligence (zero-data-retention routes) and AkashML (managed, non-community open-weight models).
 
-License: MIT.
+It stays inside the stock iOS sandbox. It guides you in other apps, acts inside its own in-app browser and through App Intents and Shortcuts, and can optionally drive a desktop you host yourself. It does not tap inside other iOS apps, and it uses no private APIs.
+
+## Status
+
+Stage 0-2 foundation. **There is no Xcode project and no app binary yet.**
+
+| Stage | What | State |
+|---|---|---|
+| 0 | Evidence audit of `saadkamal/opensky` | Documents in `docs/` |
+| 1 | Repo scaffold, canonical spec, UX brief, mock inference gateway | In this branch |
+| 2 | `OpenSkyCore` pure-Swift package and unit tests | Written; needs `swift test` on macOS |
+| 3+ | App shell, voice, capture, actuation, live providers, App Store edition | Not started |
+
+Model names, prices, endpoints and iOS 26/27 API claims in this repo come from the owner's design brief and have not been verified against live services or SDKs. See section 11 of the spec.
+
+## Layout
+
+```
+ios/         iOS code
+  Packages/OpenSkyCore/   Swift 6 package: CommandParser, SessionEpoch, ActionGuard,
+                          InferenceGateway, providers, TieredRouter, ComplianceConfig
+  PrivacyInfo.xcprivacy   privacy manifest template (incomplete by design)
+bridge/      Node.js services
+  mock-gateway/           zero-dependency mock of Surplus Intelligence and AkashML
+design/      UX brief, states and exact copy
+docs/        product-spec-1.0.md (canonical), evidence ledger, handoffs
+validation/  tests and validation notes that run without a Mac
+AGENTS.md    instructions for coding agents
+CLAUDE.md    byte-identical mirror of AGENTS.md
+```
+
+Start with `docs/product-spec-1.0.md`. It is the canonical specification and supersedes any exploratory brief.
+
+## Running the tests
+
+Mock gateway (any OS, Node.js 22 or later, no `npm install`):
+
+```
+node --test "validation/*.test.mjs"
+```
+
+Swift core package (macOS with a Swift 6 toolchain):
+
+```
+cd ios/Packages/OpenSkyCore
+swift test
+```
+
+No test contacts a live provider or spends API credits. Keep it that way.
+
+## Branch discipline
+
+- `initial-state` is the untouched baseline. Never commit to it.
+- No direct pushes to `main`. Work on a feature branch and open a pull request.
+- Current work: `feat/stage-0-to-2-foundation`.
+
+## License and attribution
+
+MIT. See `LICENSE`.
+
+- Control-plane ideas (local command short-circuit, normalized coordinates, session epoch cancellation, action guard) are ported from [saadkamal/opensky](https://github.com/saadkamal/opensky), MIT.
+- The investigation method used for the evidence ledger and reconstruction handoff follows [morluto/rea](https://github.com/morluto/rea), MIT.
+- Repository layout conventions are inspired by [firtman/agentic-mobile](https://github.com/firtman/agentic-mobile). No code or assets are copied from it.

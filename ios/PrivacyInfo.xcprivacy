@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Privacy manifest TEMPLATE. Not complete and not reviewed.
+
+  Before submission:
+  1. Confirm every key name, data-type constant and reason code below against
+     Apple's current privacy manifest documentation. They were written from
+     memory without access to the SDK.
+  2. Re-derive the collected data types from what the shipped build actually
+     sends. The entries below reflect docs/product-spec-1.0.md, not a binary.
+  3. The Broadcast Upload Extension and the Live Activity extension each need
+     their own manifest if they touch required-reason APIs.
+  4. Merge in manifests from third-party SDKs (WhisperKit if adopted).
+  5. Keep the App Store Connect privacy "nutrition label" consistent with this
+     file.
+-->
+<plist version="1.0">
+<dict>
+	<!-- CONFIRM: the app does no tracking as Apple defines it. No ad SDKs, no
+	     cross-app identifiers. If that ever changes, this becomes true and
+	     NSPrivacyTrackingDomains must list the domains. -->
+	<key>NSPrivacyTracking</key>
+	<false/>
+	<key>NSPrivacyTrackingDomains</key>
+	<array/>
+
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array>
+		<!-- Downscaled screenshots, typed text and speech transcripts sent to
+		     Surplus Intelligence (ZDR) and AkashML (managed non-community
+		     models) after the user accepts the AI consent gate.
+		     CONFIRM: "other user content" is the right category for screen
+		     frames; and whether "linked" must be true in APPSTORE_EDITION,
+		     where requests pass through an authenticated backend proxy. -->
+		<dict>
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypeOtherUserContent</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypeTracking</key>
+			<false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key>
+			<array>
+				<string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+			</array>
+		</dict>
+		<!-- TO ADD for APPSTORE_EDITION once the backend exists (CONFIRM each):
+		     - user ID (account for credit packs and account deletion)
+		     - purchase history (StoreKit credit packs)
+		     Audio is transcribed on-device and is NOT collected; do not add an
+		     audio data type unless that changes. -->
+	</array>
+
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<!-- UserDefaults: non-secret settings and consent state only. API keys
+		     are Keychain-only and must never be stored here.
+		     CONFIRM reason codes: CA92.1 = app's own defaults; 1C8F.1 = App
+		     Group defaults shared with the broadcast extension. Remove any
+		     that the shipped code does not need. -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>CA92.1</string>
+				<string>1C8F.1</string>
+			</array>
+		</dict>
+		<!-- TO ADD only if the shipped code uses them (CONFIRM by scanning the
+		     binary): file timestamp, system boot time, disk space. -->
+	</array>
+</dict>
+</plist>

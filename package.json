@@ -1,0 +1,12 @@
+{
+  "name": "mytodo",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"validation/*.test.mjs\""
+  }
+}
