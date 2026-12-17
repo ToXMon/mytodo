@@ -1,170 +1,67 @@
-# Todo App with Deadlines
+# Native iOS screen-and-voice agent (working title)
 
-A full-stack todo application with deadline tracking and email notifications. Built with Node.js, React, and PostgreSQL (Supabase).
+A native iOS app that watches the screen you choose to share, listens to your voice on-device, and helps you get things done. Simple commands ("scroll down", "stop") run locally with zero model tokens. Everything else goes through a tiered inference gateway built on Surplus Intelligence (zero-data-retention routes) and AkashML (managed, non-community open-weight models).
 
-## Features
+It stays inside the stock iOS sandbox. It guides you in other apps, acts inside its own in-app browser and through App Intents and Shortcuts, and can optionally drive a desktop you host yourself. It does not tap inside other iOS apps, and it uses no private APIs.
 
-- ✅ Create, Read, Update, Delete todos (CRUD)
-- 📅 Deadline management with date/time picker
-- 🎯 Priority levels (High, Medium, Low)
-- 📊 Status tracking (Pending, In Progress, Completed)
-- 🔔 Email notifications for upcoming and overdue deadlines
-- 📱 Mobile-responsive design
-- 🔍 Filter and sort by status, priority, and due date
+## Status
 
-## Tech Stack
+Stage 0-2 foundation. **There is no Xcode project and no app binary yet.**
 
-- **Frontend**: React 18, Vite, CSS3
-- **Backend**: Node.js, Express
-- **Database**: PostgreSQL (Supabase)
-- **Email**: Nodemailer
-- **Deployment**: Vercel
+| Stage | What | State |
+|---|---|---|
+| 0 | Evidence audit of `saadkamal/opensky` | Documents in `docs/` |
+| 1 | Repo scaffold, canonical spec, UX brief, mock inference gateway | In this branch |
+| 2 | `OpenSkyCore` pure-Swift package and unit tests | Written; needs `swift test` on macOS |
+| 3+ | App shell, voice, capture, actuation, live providers, App Store edition | Not started |
 
-## Project Structure
+Model names, prices, endpoints and iOS 26/27 API claims in this repo come from the owner's design brief and have not been verified against live services or SDKs. See section 11 of the spec.
+
+## Layout
 
 ```
-├── backend/
-│   ├── src/
-│   │   ├── config/         # Configuration files
-│   │   ├── controllers/    # Route controllers
-│   │   ├── middleware/     # Express middleware
-│   │   ├── routes/         # API routes
-│   │   ├── services/       # Business logic
-│   │   ├── jobs/           # Cron jobs (notifications)
-│   │   └── index.js        # Entry point
-│   └── database/
-│       └── schema.sql      # Database schema
-├── frontend/
-│   ├── src/
-│   │   ├── api/            # API client
-│   │   ├── components/     # React components
-│   │   ├── context/        # React context (state)
-│   │   └── styles/         # CSS styles
-│   └── index.html
-└── vercel.json             # Vercel deployment config
+ios/         iOS code
+  Packages/OpenSkyCore/   Swift 6 package: CommandParser, SessionEpoch, ActionGuard,
+                          InferenceGateway, providers, TieredRouter, ComplianceConfig
+  PrivacyInfo.xcprivacy   privacy manifest template (incomplete by design)
+bridge/      Node.js services
+  mock-gateway/           zero-dependency mock of Surplus Intelligence and AkashML
+design/      UX brief, states and exact copy
+docs/        product-spec-1.0.md (canonical), evidence ledger, handoffs
+validation/  tests and validation notes that run without a Mac
+AGENTS.md    instructions for coding agents
+CLAUDE.md    byte-identical mirror of AGENTS.md
 ```
 
-## Getting Started
+Start with `docs/product-spec-1.0.md`. It is the canonical specification and supersedes any exploratory brief.
 
-### Prerequisites
+## Running the tests
 
-- Node.js 18+
-- Supabase account (free tier available)
-- Gmail account or SMTP service for emails
+Mock gateway (any OS, Node.js 22 or later, no `npm install`):
 
-### 1. Set up Supabase
-
-1. Create a new project at [supabase.com](https://supabase.com)
-2. Go to SQL Editor and run the schema from `backend/database/schema.sql`
-3. Copy your project URL and anon key from Settings > API
-
-### 2. Configure Backend
-
-```bash
-cd backend
-cp .env.example .env
+```
+node --test "validation/*.test.mjs"
 ```
 
-Edit `.env` with your values:
+Swift core package (macOS with a Swift 6 toolchain):
 
-```env
-PORT=3001
-NODE_ENV=development
-
-# Supabase
-SUPABASE_URL=https://your-project.supabase.co
-SUPABASE_ANON_KEY=your-anon-key
-
-# Email (Gmail example)
-EMAIL_HOST=smtp.gmail.com
-EMAIL_PORT=587
-EMAIL_USER=your-email@gmail.com
-EMAIL_PASS=your-app-password
-EMAIL_FROM=your-email@gmail.com
-
-FRONTEND_URL=http://localhost:5173
+```
+cd ios/Packages/OpenSkyCore
+swift test
 ```
 
-**Gmail Setup**: Enable 2FA and create an [App Password](https://support.google.com/accounts/answer/185833).
+No test contacts a live provider or spends API credits. Keep it that way.
 
-### 3. Install Dependencies
+## Branch discipline
 
-```bash
-# Backend
-cd backend
-npm install
+- `initial-state` is the untouched baseline. Never commit to it.
+- No direct pushes to `main`. Work on a feature branch and open a pull request.
+- Current work: `feat/stage-0-to-2-foundation`.
 
-# Frontend
-cd ../frontend
-npm install
-```
+## License and attribution
 
-### 4. Run Development Server
+MIT. See `LICENSE`.
 
-```bash
-# Terminal 1 - Backend
-cd backend
-npm run dev
-
-# Terminal 2 - Frontend
-cd frontend
-npm run dev
-```
-
-Visit `http://localhost:5173` to use the app.
-
-### 5. Run Notification Job (Optional)
-
-```bash
-cd backend
-npm run notify
-```
-
-This runs the email notification checker (checks every hour).
-
-## Deployment to Vercel
-
-### 1. Push to GitHub
-
-```bash
-git add .
-git commit -m "Initial commit"
-git push origin main
-```
-
-### 2. Deploy to Vercel
-
-1. Go to [vercel.com](https://vercel.com) and import your repo
-2. Add environment variables in Settings > Environment Variables:
-   - `SUPABASE_URL`
-   - `SUPABASE_ANON_KEY`
-   - `EMAIL_HOST`
-   - `EMAIL_PORT`
-   - `EMAIL_USER`
-   - `EMAIL_PASS`
-   - `EMAIL_FROM`
-3. Deploy!
-
-### 3. Set up Notifications (Vercel Cron)
-
-For production notifications, set up a Vercel Cron job or use an external service like:
-- Vercel Cron (requires Pro plan)
-- GitHub Actions scheduled workflow
-- External cron service (cron-job.org)
-
-## API Endpoints
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/api/todos` | Get all todos |
-| GET | `/api/todos/:id` | Get single todo |
-| POST | `/api/todos` | Create todo |
-| PUT | `/api/todos/:id` | Update todo |
-| DELETE | `/api/todos/:id` | Delete todo |
-| GET | `/api/todos/due-soon` | Get todos due in 24h |
-| GET | `/api/todos/overdue` | Get overdue todos |
-| POST | `/api/users/login` | Login/register user |
-
-## License
-
-MIT
+- Control-plane ideas (local command short-circuit, normalized coordinates, session epoch cancellation, action guard) are ported from [saadkamal/opensky](https://github.com/saadkamal/opensky), MIT.
+- The investigation method used for the evidence ledger and reconstruction handoff follows [morluto/rea](https://github.com/morluto/rea), MIT.
+- Repository layout conventions are inspired by [firtman/agentic-mobile](https://github.com/firtman/agentic-mobile). No code or assets are copied from it.

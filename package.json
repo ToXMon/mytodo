@@ -1,19 +1,12 @@
 {
-  "name": "todo-app",
-  "version": "1.0.0",
-  "description": "Todo App with Deadlines - Full Stack Application",
+  "name": "mytodo",
   "private": true,
-  "scripts": {
-    "dev": "echo 'Use: cd frontend && npm run dev' && cd frontend && npm run dev",
-    "build": "cd frontend && npm install && npm run build",
-    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
-    "start": "node backend/src/index.js"
-  },
-  "workspaces": [
-    "backend",
-    "frontend"
-  ],
+  "license": "MIT",
+  "type": "module",
   "engines": {
-    "node": "24.x"
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"validation/*.test.mjs\""
   }
 }
