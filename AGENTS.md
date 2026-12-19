@@ -6,7 +6,7 @@ This file exists twice, as `AGENTS.md` and `CLAUDE.md`, with byte-identical cont
 
 A native iOS (Swift/SwiftUI, iOS 26 minimum, iOS 27 primary capture path) screen-and-voice agent. It watches the screen the user shares, listens on-device, runs deterministic commands locally with zero model tokens, and routes the rest through a tiered inference gateway (Surplus Intelligence and AkashML). It acts only inside its own `WKWebView`, through App Intents/Shortcuts/Universal Links, or on a user-hosted desktop over an optional bridge. It never taps inside other iOS apps.
 
-Current status: Stage 0-2 foundation. There is no Xcode project and no app binary. What exists is documentation, a mock inference gateway with tests, and the `OpenSkyCore` Swift package.
+Current status: Stages 0–9 scaffold on macOS. `ios/OpenSky.xcodeproj` builds OpenSource and AppStore schemes for the Simulator; OpenSkyCore and mock-gateway tests pass. Stage 10 (TestFlight/ASC) is out of scope. Device capture, live providers, real IAP and a Mode B desktop host still need the owner.
 
 ## Source of truth
 

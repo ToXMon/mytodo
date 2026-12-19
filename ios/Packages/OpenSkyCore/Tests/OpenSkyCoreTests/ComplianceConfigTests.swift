@@ -29,11 +29,25 @@ final class ComplianceConfigTests: XCTestCase {
 
     func testCurrentEditionFollowsTheCompileTimeFlag() {
         #if APPSTORE_EDITION
+        Edition.bootstrap(.appStore)
         XCTAssertEqual(Edition.current, .appStore)
         #else
+        Edition.bootstrap(.openSource)
         XCTAssertEqual(Edition.current, .openSource)
         #endif
         XCTAssertEqual(EditionFeatures.current, EditionFeatures.features(for: Edition.current))
+    }
+
+    func testBootstrapOverridesPackageDefault() {
+        Edition.bootstrap(.appStore)
+        XCTAssertEqual(Edition.current, .appStore)
+        Edition.bootstrap(.openSource)
+        XCTAssertEqual(Edition.current, .openSource)
+        #if APPSTORE_EDITION
+        Edition.bootstrap(.appStore)
+        #else
+        Edition.bootstrap(.openSource)
+        #endif
     }
 
     func testExactlyOneEditionFlagIsDefined() {
@@ -128,7 +142,6 @@ final class ComplianceConfigTests: XCTestCase {
         XCTAssertNil(deleted)
     }
 
-    #if !APPSTORE_EDITION
     func testKeychainAPIKeyProviderReadsBYOKKeys() async throws {
         let store = InMemoryKeychainStore()
         let keys = KeychainAPIKeyProvider(store: store)
@@ -167,5 +180,4 @@ final class ComplianceConfigTests: XCTestCase {
         let sent = await transport.requests
         XCTAssertTrue(sent.isEmpty)
     }
-    #endif
 }

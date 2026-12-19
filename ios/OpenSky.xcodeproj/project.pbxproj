@@ -1,0 +1,1473 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		010F887AC99FC14371678BAE /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7EB9CEE19417EC2BDC18C7F1 /* WebKit.framework */; };
+		018DC0A60C14A7F64695D2DD /* ScreenCaptureKitCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2343B9435BA8BB991887852 /* ScreenCaptureKitCapture.swift */; };
+		02160A501ADF60AB29B0BD6D /* VoicePlane.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD74AEBA36F18521A2F01B40 /* VoicePlane.swift */; };
+		034D03B88EB735355290D639 /* FrameDeltaFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64679CC25E47C72F7F2DE74E /* FrameDeltaFilter.swift */; };
+		13C7C374AF39035B530BCEEA /* OpenSkyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7738DCC6BF7E507A2AE6297 /* OpenSkyApp.swift */; };
+		179CFB0CBE223F771967B844 /* FailoverBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF5C28AF49CFA7FD7B3FE85E /* FailoverBannerView.swift */; };
+		1EA92AD9B2578B208694700D /* PermissionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D134A69F53D624E0CF7BB974 /* PermissionsView.swift */; };
+		1FFC30CBBDA4AC475482E13E /* SingleFlightLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EB8852AC903132E75469A48 /* SingleFlightLock.swift */; };
+		2114B36585E5B00149EB0A36 /* FrameDeltaFilterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 775D82DAAF4072AFAB59A7A2 /* FrameDeltaFilterTests.swift */; };
+		228AD16E862F138A19C03676 /* OpenSkyCore in Frameworks */ = {isa = PBXBuildFile; productRef = D2ADC07C8C9DEF318CBAE045 /* OpenSkyCore */; };
+		230407AF1E651888206EE6C0 /* ActivityKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C6B06CD0EBB338436FBE6DC4 /* ActivityKit.framework */; };
+		2775ABB169EC2AF813311FBC /* SpeechTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = A290DE3279B6D51CD5F08456 /* SpeechTranscriber.swift */; };
+		2D03A197578424E09C1F2A82 /* OfflineBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106EA9325A79EEE8FD8C6701 /* OfflineBanner.swift */; };
+		3279797C2594B2D01B6B33BC /* FrameDeltaFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64679CC25E47C72F7F2DE74E /* FrameDeltaFilter.swift */; };
+		3533174AE95022892CC4CDF6 /* AIDataUseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F86A2BC87F147F23C508C96 /* AIDataUseView.swift */; };
+		38243CDC525496EBF7A62616 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C0B00ABFF00D858F2C73357 /* OnboardingView.swift */; };
+		3ADB872D855B3D7FEE5A8182 /* WebViewActuator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D6E044C2D2F3A863CE49D3 /* WebViewActuator.swift */; };
+		3BEA6DDF387BDBB81A315CCD /* ReplayKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5FBAC363E9AC192176D5C607 /* ReplayKit.framework */; };
+		3D3D07AC905FCB0AD10BC4C4 /* SingleFlightLockTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FED59199E7BCD62D153F8F91 /* SingleFlightLockTests.swift */; };
+		3F9C100CCB19236D6B5B455F /* CreditsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDE156F737EEC6AEABEDC577 /* CreditsView.swift */; };
+		41BC1523999EF18C127204BF /* AppCopy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7546F5F80FFFE9FAA01E186C /* AppCopy.swift */; };
+		42DE35730B389F2084B25AFC /* SharingActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29786336572C2318D1812627 /* SharingActivityAttributes.swift */; };
+		430B3F1F7E90A94F964CF4BA /* ModeBSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFB4CC1BAD381D98EE044ABC /* ModeBSettingsView.swift */; };
+		5296F3C40937F563BDD45C8C /* SharingActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5AC8F40CECB4190E9BCE574A /* SharingActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5D567ACFF1241EFE95162E8A /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0251DA708D0DF33B45FBDA3 /* AppRoute.swift */; };
+		5E9359ECA27C07E039B75347 /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 98B66FD3E077C775D91B1E8F /* CoreVideo.framework */; };
+		60C405FAF6944A1CAAB70287 /* BrowserAgentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1767624D7B9509E7624E028C /* BrowserAgentView.swift */; };
+		62AAB2D460C5BD9AC84CFB15 /* SharingActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0611E659D23ECAB116C2D37 /* SharingActivityWidget.swift */; };
+		663C5F4835C74AB532987A14 /* DestructiveConfirmationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAABCB6BC4BD7AB43E4E6B63 /* DestructiveConfirmationSheet.swift */; };
+		67EFB8C39037F6943D598945 /* Speech.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D9911C5D32DE618DB24D0EF1 /* Speech.framework */; };
+		69DA6DB8F12B49651BA6EFE1 /* OpenSkyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 08D6394BAC2431F9D83EA5DD /* OpenSkyCore */; };
+		6A640381F896E829F5E104F1 /* CapturePlane.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4744E2670A849504A665EF8 /* CapturePlane.swift */; };
+		76CBC1A80A52064FF43906B2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A67E7D6E55AF1CBE838D3A3B /* SettingsView.swift */; };
+		7928A79A095EA4E00CCF3281 /* ConsentGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795D176C388335432733BCDF /* ConsentGateView.swift */; };
+		7C493F4645FA30A58E51530C /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 725EBE36D66ED31EE0C6CFF9 /* StoreKit.framework */; };
+		820C25B9AFC0399013772C91 /* SessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A6BAD297E2E2F70B5399DED /* SessionView.swift */; };
+		84E17F40FB16B523BCBDC9AE /* ReplayKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5FBAC363E9AC192176D5C607 /* ReplayKit.framework */; };
+		88A753B9569E8D0E3D429E76 /* OnboardingConsentUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 992C5B028B436BCE11A1B719 /* OnboardingConsentUITests.swift */; };
+		8C8D01DED966B885A4CBCA28 /* SampleHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F9BD8E87B5F7AD2A3BFF2F6 /* SampleHandler.swift */; };
+		8D82B3D01CF782D77EB4FB3C /* SharingActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29786336572C2318D1812627 /* SharingActivityAttributes.swift */; };
+		8E7E42AFD1FCFA71BD942BD7 /* VideoToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9CDF2B3D2FD942A8888907D7 /* VideoToolbox.framework */; };
+		94056A260AF89746B5CBDF3A /* Network.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CD123D555D8FEB81354F903E /* Network.framework */; };
+		9AADA6E078767A1BC3FDE730 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C24128220B500BD43406705 /* AppModel.swift */; };
+		9DE4EA728B2B736CEE75094E /* GatewayFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B9407682FDA645A33D99286 /* GatewayFactory.swift */; };
+		A14E151BF78F99731A0118F1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C91218CC51DFBCC4722ADC15 /* PrivacyInfo.xcprivacy */; };
+		A4D5DB1A5BFC64618A86A2AB /* ModeBBridgeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 699E4F66774D5B5264D4E07A /* ModeBBridgeClient.swift */; };
+		A5DE6072DFDDBB7B83142E1D /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DE0BC7C333A227ED98723B43 /* CoreMedia.framework */; };
+		A8BA5921535B40C6FEBDA456 /* ConsentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E736D82D9775361AE62E53C /* ConsentStore.swift */; };
+		B73A5AADCB09B4B6B7B98217 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 354FC29C2FE0BFA07E948996 /* AVFoundation.framework */; };
+		C084EFC516C8D80F89BF1FA7 /* BroadcastCaptureCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20F3AF5186725FA53B99E418 /* BroadcastCaptureCoordinator.swift */; };
+		C342FC05543519C27417BC01 /* CreditStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 562D1A15A6F036AA7323E5B9 /* CreditStore.swift */; };
+		C59665A7022E793993FBE9A6 /* SharingActivityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8DAE59DB53DD4FA6FCF3E1A /* SharingActivityController.swift */; };
+		C832C24ECBF07AD361A98A80 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485BAEEE1DFD6600A50EBF26 /* RootView.swift */; };
+		CF0FD0B421895BE5687D8AA5 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABAABEA05B22E218A10DD012 /* WidgetKit.framework */; };
+		D2A19900ABFFB3FEC6C1E275 /* LocalCommandExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2462AC978EEA4D08AE8642 /* LocalCommandExecutor.swift */; };
+		D38829DE1EC66A3E350D0EF1 /* SingleFlightLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EB8852AC903132E75469A48 /* SingleFlightLock.swift */; };
+		D5E0BB46C40745AF4BB31EA2 /* AppCopyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB49340633EBE95A3A6571D9 /* AppCopyTests.swift */; };
+		D7F6674EB3640FF3B11A05B8 /* SecureKeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D468B3C19C3CE595448CF92 /* SecureKeychainStore.swift */; };
+		DB77F793C64A8DFB3980EA0F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF82754C2787BE0CD5174F7D /* Assets.xcassets */; };
+		F3B308BC171FFA39BEC041C3 /* SessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E5C0F59A80A0F05DC9E3232 /* SessionController.swift */; };
+		FEDF6FAB6E2FF78DD458C793 /* IdleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CB452A114C9448E0BAE1393 /* IdleView.swift */; };
+		FEF9BEE64A0FB4CCA86021DF /* BroadcastUploadExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B6EBFF877B2B9CE6E9FB7976 /* BroadcastUploadExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FF9E7BD5A075069C2E5E1F95 /* ModeBBridgeClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A386B37EBE823A1D66F9E831 /* ModeBBridgeClientTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		36EE55A599189AEB0235E4D5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D15138552DE5EA72CA7C2DE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EF3B998A962AC3828D08A201;
+			remoteInfo = BroadcastUploadExtension;
+		};
+		66485AFDD18E6B96B4C57F8F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D15138552DE5EA72CA7C2DE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DFD537ED84F38227221954F9;
+			remoteInfo = OpenSky;
+		};
+		90F2F2115F5A7773821666BB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D15138552DE5EA72CA7C2DE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 46A0DBBD05FBD3C9220C27E6;
+			remoteInfo = SharingActivityExtension;
+		};
+		E4CE0E2D9C944BE644F7EDB7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D15138552DE5EA72CA7C2DE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DFD537ED84F38227221954F9;
+			remoteInfo = OpenSky;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		80C5297ABBCE2E63AC5A1B3B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				5296F3C40937F563BDD45C8C /* SharingActivityExtension.appex in Embed Foundation Extensions */,
+				FEF9BEE64A0FB4CCA86021DF /* BroadcastUploadExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		08A1CF29BBE9159819DE3967 /* OpenSky.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OpenSky.entitlements; sourceTree = "<group>"; };
+		0D468B3C19C3CE595448CF92 /* SecureKeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureKeychainStore.swift; sourceTree = "<group>"; };
+		106EA9325A79EEE8FD8C6701 /* OfflineBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineBanner.swift; sourceTree = "<group>"; };
+		1767624D7B9509E7624E028C /* BrowserAgentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserAgentView.swift; sourceTree = "<group>"; };
+		1A6BAD297E2E2F70B5399DED /* SessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionView.swift; sourceTree = "<group>"; };
+		20F3AF5186725FA53B99E418 /* BroadcastCaptureCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BroadcastCaptureCoordinator.swift; sourceTree = "<group>"; };
+		29786336572C2318D1812627 /* SharingActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharingActivityAttributes.swift; sourceTree = "<group>"; };
+		2EB8852AC903132E75469A48 /* SingleFlightLock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleFlightLock.swift; sourceTree = "<group>"; };
+		2F5CE407880554915C3AA610 /* OpenSkyCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = OpenSkyCore; path = Packages/OpenSkyCore; sourceTree = SOURCE_ROOT; };
+		2F9BD8E87B5F7AD2A3BFF2F6 /* SampleHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleHandler.swift; sourceTree = "<group>"; };
+		2FFEAE9DE339C098591F9905 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		354FC29C2FE0BFA07E948996 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		3F86A2BC87F147F23C508C96 /* AIDataUseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIDataUseView.swift; sourceTree = "<group>"; };
+		485BAEEE1DFD6600A50EBF26 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		4CB452A114C9448E0BAE1393 /* IdleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdleView.swift; sourceTree = "<group>"; };
+		562D1A15A6F036AA7323E5B9 /* CreditStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreditStore.swift; sourceTree = "<group>"; };
+		5AC8F40CECB4190E9BCE574A /* SharingActivityExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SharingActivityExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E736D82D9775361AE62E53C /* ConsentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConsentStore.swift; sourceTree = "<group>"; };
+		5FBAC363E9AC192176D5C607 /* ReplayKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ReplayKit.framework; path = System/Library/Frameworks/ReplayKit.framework; sourceTree = SDKROOT; };
+		64679CC25E47C72F7F2DE74E /* FrameDeltaFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameDeltaFilter.swift; sourceTree = "<group>"; };
+		665D6809C941AF5132BDD63A /* OpenSkyUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OpenSkyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		699E4F66774D5B5264D4E07A /* ModeBBridgeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeBBridgeClient.swift; sourceTree = "<group>"; };
+		6E2462AC978EEA4D08AE8642 /* LocalCommandExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalCommandExecutor.swift; sourceTree = "<group>"; };
+		725EBE36D66ED31EE0C6CFF9 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		7546F5F80FFFE9FAA01E186C /* AppCopy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCopy.swift; sourceTree = "<group>"; };
+		775D82DAAF4072AFAB59A7A2 /* FrameDeltaFilterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameDeltaFilterTests.swift; sourceTree = "<group>"; };
+		795D176C388335432733BCDF /* ConsentGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConsentGateView.swift; sourceTree = "<group>"; };
+		7C24128220B500BD43406705 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		7E5C0F59A80A0F05DC9E3232 /* SessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionController.swift; sourceTree = "<group>"; };
+		7EB9CEE19417EC2BDC18C7F1 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		8C0B00ABFF00D858F2C73357 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		98B66FD3E077C775D91B1E8F /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreVideo.framework; path = System/Library/Frameworks/CoreVideo.framework; sourceTree = SDKROOT; };
+		992C5B028B436BCE11A1B719 /* OnboardingConsentUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingConsentUITests.swift; sourceTree = "<group>"; };
+		9B9407682FDA645A33D99286 /* GatewayFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GatewayFactory.swift; sourceTree = "<group>"; };
+		9CDF2B3D2FD942A8888907D7 /* VideoToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VideoToolbox.framework; path = System/Library/Frameworks/VideoToolbox.framework; sourceTree = SDKROOT; };
+		A0251DA708D0DF33B45FBDA3 /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRoute.swift; sourceTree = "<group>"; };
+		A290DE3279B6D51CD5F08456 /* SpeechTranscriber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechTranscriber.swift; sourceTree = "<group>"; };
+		A386B37EBE823A1D66F9E831 /* ModeBBridgeClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeBBridgeClientTests.swift; sourceTree = "<group>"; };
+		A67E7D6E55AF1CBE838D3A3B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AB5261B74700875769E1A568 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		ABAABEA05B22E218A10DD012 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		AD74AEBA36F18521A2F01B40 /* VoicePlane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoicePlane.swift; sourceTree = "<group>"; };
+		AF82754C2787BE0CD5174F7D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B6EBFF877B2B9CE6E9FB7976 /* BroadcastUploadExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = BroadcastUploadExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB49340633EBE95A3A6571D9 /* AppCopyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCopyTests.swift; sourceTree = "<group>"; };
+		C1AC379BF7620291D945371E /* SharingActivity.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SharingActivity.entitlements; sourceTree = "<group>"; };
+		C3D6E044C2D2F3A863CE49D3 /* WebViewActuator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewActuator.swift; sourceTree = "<group>"; };
+		C6B06CD0EBB338436FBE6DC4 /* ActivityKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ActivityKit.framework; path = System/Library/Frameworks/ActivityKit.framework; sourceTree = SDKROOT; };
+		C91218CC51DFBCC4722ADC15 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		CAABCB6BC4BD7AB43E4E6B63 /* DestructiveConfirmationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DestructiveConfirmationSheet.swift; sourceTree = "<group>"; };
+		CC9CBC1EBAF1CDA52AE2B902 /* OpenSky.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OpenSky.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD123D555D8FEB81354F903E /* Network.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Network.framework; path = System/Library/Frameworks/Network.framework; sourceTree = SDKROOT; };
+		CE2A32C69493C57B9C8B3A50 /* BroadcastUpload.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BroadcastUpload.entitlements; sourceTree = "<group>"; };
+		D0611E659D23ECAB116C2D37 /* SharingActivityWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharingActivityWidget.swift; sourceTree = "<group>"; };
+		D134A69F53D624E0CF7BB974 /* PermissionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsView.swift; sourceTree = "<group>"; };
+		D8DAE59DB53DD4FA6FCF3E1A /* SharingActivityController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharingActivityController.swift; sourceTree = "<group>"; };
+		D9911C5D32DE618DB24D0EF1 /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = System/Library/Frameworks/Speech.framework; sourceTree = SDKROOT; };
+		DDE156F737EEC6AEABEDC577 /* CreditsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreditsView.swift; sourceTree = "<group>"; };
+		DE0BC7C333A227ED98723B43 /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = System/Library/Frameworks/CoreMedia.framework; sourceTree = SDKROOT; };
+		DFB4CC1BAD381D98EE044ABC /* ModeBSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeBSettingsView.swift; sourceTree = "<group>"; };
+		E4744E2670A849504A665EF8 /* CapturePlane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapturePlane.swift; sourceTree = "<group>"; };
+		E58C6E08BCADD5BF108565CB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F2343B9435BA8BB991887852 /* ScreenCaptureKitCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCaptureKitCapture.swift; sourceTree = "<group>"; };
+		F7738DCC6BF7E507A2AE6297 /* OpenSkyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenSkyApp.swift; sourceTree = "<group>"; };
+		FB6D17D9AEF4AEC2788CE111 /* OpenSkyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OpenSkyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FED59199E7BCD62D153F8F91 /* SingleFlightLockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleFlightLockTests.swift; sourceTree = "<group>"; };
+		FF5C28AF49CFA7FD7B3FE85E /* FailoverBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FailoverBannerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3A9BE4737B744F7118C2FE3F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				228AD16E862F138A19C03676 /* OpenSkyCore in Frameworks */,
+				67EFB8C39037F6943D598945 /* Speech.framework in Frameworks */,
+				B73A5AADCB09B4B6B7B98217 /* AVFoundation.framework in Frameworks */,
+				010F887AC99FC14371678BAE /* WebKit.framework in Frameworks */,
+				230407AF1E651888206EE6C0 /* ActivityKit.framework in Frameworks */,
+				CF0FD0B421895BE5687D8AA5 /* WidgetKit.framework in Frameworks */,
+				84E17F40FB16B523BCBDC9AE /* ReplayKit.framework in Frameworks */,
+				94056A260AF89746B5CBDF3A /* Network.framework in Frameworks */,
+				7C493F4645FA30A58E51530C /* StoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEB55F92D2F5D4DBEA6FDC50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69DA6DB8F12B49651BA6EFE1 /* OpenSkyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE833C8E3D575958284C2641 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BEA6DDF387BDBB81A315CCD /* ReplayKit.framework in Frameworks */,
+				8E7E42AFD1FCFA71BD942BD7 /* VideoToolbox.framework in Frameworks */,
+				A5DE6072DFDDBB7B83142E1D /* CoreMedia.framework in Frameworks */,
+				5E9359ECA27C07E039B75347 /* CoreVideo.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		016BFB7FA06A3A62BF7FC5E6 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				5E736D82D9775361AE62E53C /* ConsentStore.swift */,
+				0D468B3C19C3CE595448CF92 /* SecureKeychainStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		0176339E1513277A7E388649 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9E551F11D6C74DB7D38CC187 /* Settings */,
+				1767624D7B9509E7624E028C /* BrowserAgentView.swift */,
+				795D176C388335432733BCDF /* ConsentGateView.swift */,
+				CAABCB6BC4BD7AB43E4E6B63 /* DestructiveConfirmationSheet.swift */,
+				FF5C28AF49CFA7FD7B3FE85E /* FailoverBannerView.swift */,
+				4CB452A114C9448E0BAE1393 /* IdleView.swift */,
+				106EA9325A79EEE8FD8C6701 /* OfflineBanner.swift */,
+				8C0B00ABFF00D858F2C73357 /* OnboardingView.swift */,
+				D134A69F53D624E0CF7BB974 /* PermissionsView.swift */,
+				485BAEEE1DFD6600A50EBF26 /* RootView.swift */,
+				1A6BAD297E2E2F70B5399DED /* SessionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		238F3FBFE5130D23C6C395FA /* SharingActivityExtension */ = {
+			isa = PBXGroup;
+			children = (
+				E58C6E08BCADD5BF108565CB /* Info.plist */,
+				C1AC379BF7620291D945371E /* SharingActivity.entitlements */,
+				D0611E659D23ECAB116C2D37 /* SharingActivityWidget.swift */,
+			);
+			path = SharingActivityExtension;
+			sourceTree = "<group>";
+		};
+		305E6D4E21C739FED34DD5A9 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				2F5CE407880554915C3AA610 /* OpenSkyCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		34C71DDFAD9587DAE02CECBB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DCCC25F5EAB38678A216D681 /* Capture */,
+				79F01C12CDA12C578604E7B1 /* LiveActivity */,
+				016BFB7FA06A3A62BF7FC5E6 /* Persistence */,
+				8F5966B6B76EBC651A15E62E /* Services */,
+				0176339E1513277A7E388649 /* Views */,
+				7546F5F80FFFE9FAA01E186C /* AppCopy.swift */,
+				7C24128220B500BD43406705 /* AppModel.swift */,
+				A0251DA708D0DF33B45FBDA3 /* AppRoute.swift */,
+				AF82754C2787BE0CD5174F7D /* Assets.xcassets */,
+				2FFEAE9DE339C098591F9905 /* Info.plist */,
+				08A1CF29BBE9159819DE3967 /* OpenSky.entitlements */,
+				F7738DCC6BF7E507A2AE6297 /* OpenSkyApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4794123C08C585C4C6D60B99 /* Actuation */ = {
+			isa = PBXGroup;
+			children = (
+				6E2462AC978EEA4D08AE8642 /* LocalCommandExecutor.swift */,
+				C3D6E044C2D2F3A863CE49D3 /* WebViewActuator.swift */,
+			);
+			path = Actuation;
+			sourceTree = "<group>";
+		};
+		56C2073C791FF09E144249D2 /* Inference */ = {
+			isa = PBXGroup;
+			children = (
+				9B9407682FDA645A33D99286 /* GatewayFactory.swift */,
+				7E5C0F59A80A0F05DC9E3232 /* SessionController.swift */,
+			);
+			path = Inference;
+			sourceTree = "<group>";
+		};
+		59012A8C4A55269F65EB52F1 /* LiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				D8DAE59DB53DD4FA6FCF3E1A /* SharingActivityController.swift */,
+			);
+			path = LiveActivity;
+			sourceTree = "<group>";
+		};
+		59049F94E73B3CC2311AB1FA /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				562D1A15A6F036AA7323E5B9 /* CreditStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		79F01C12CDA12C578604E7B1 /* LiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				29786336572C2318D1812627 /* SharingActivityAttributes.swift */,
+			);
+			path = LiveActivity;
+			sourceTree = "<group>";
+		};
+		8A9B29FDA9A4676B3DC23C50 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				20F3AF5186725FA53B99E418 /* BroadcastCaptureCoordinator.swift */,
+				E4744E2670A849504A665EF8 /* CapturePlane.swift */,
+				F2343B9435BA8BB991887852 /* ScreenCaptureKitCapture.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		8F5966B6B76EBC651A15E62E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4794123C08C585C4C6D60B99 /* Actuation */,
+				DD45E9C1DBF008BD613451C0 /* Bridge */,
+				8A9B29FDA9A4676B3DC23C50 /* Capture */,
+				56C2073C791FF09E144249D2 /* Inference */,
+				59012A8C4A55269F65EB52F1 /* LiveActivity */,
+				59049F94E73B3CC2311AB1FA /* Store */,
+				CACC7F71FA2544554BA36CBF /* Voice */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9E551F11D6C74DB7D38CC187 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				3F86A2BC87F147F23C508C96 /* AIDataUseView.swift */,
+				DDE156F737EEC6AEABEDC577 /* CreditsView.swift */,
+				DFB4CC1BAD381D98EE044ABC /* ModeBSettingsView.swift */,
+				A67E7D6E55AF1CBE838D3A3B /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AF99BCB2D405455E3541DC12 /* BroadcastUploadExtension */ = {
+			isa = PBXGroup;
+			children = (
+				CE2A32C69493C57B9C8B3A50 /* BroadcastUpload.entitlements */,
+				AB5261B74700875769E1A568 /* Info.plist */,
+				2F9BD8E87B5F7AD2A3BFF2F6 /* SampleHandler.swift */,
+			);
+			path = BroadcastUploadExtension;
+			sourceTree = "<group>";
+		};
+		B554C94AD684362A5D820179 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C6B06CD0EBB338436FBE6DC4 /* ActivityKit.framework */,
+				354FC29C2FE0BFA07E948996 /* AVFoundation.framework */,
+				DE0BC7C333A227ED98723B43 /* CoreMedia.framework */,
+				98B66FD3E077C775D91B1E8F /* CoreVideo.framework */,
+				CD123D555D8FEB81354F903E /* Network.framework */,
+				5FBAC363E9AC192176D5C607 /* ReplayKit.framework */,
+				D9911C5D32DE618DB24D0EF1 /* Speech.framework */,
+				725EBE36D66ED31EE0C6CFF9 /* StoreKit.framework */,
+				9CDF2B3D2FD942A8888907D7 /* VideoToolbox.framework */,
+				7EB9CEE19417EC2BDC18C7F1 /* WebKit.framework */,
+				ABAABEA05B22E218A10DD012 /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C2B53D752F6C2E76F948E286 = {
+			isa = PBXGroup;
+			children = (
+				34C71DDFAD9587DAE02CECBB /* App */,
+				AF99BCB2D405455E3541DC12 /* BroadcastUploadExtension */,
+				FCDCCDBDBB1F9CB6E22280B9 /* OpenSkyTests */,
+				EECA3000619BC8E70768C57C /* OpenSkyUITests */,
+				305E6D4E21C739FED34DD5A9 /* Packages */,
+				238F3FBFE5130D23C6C395FA /* SharingActivityExtension */,
+				C91218CC51DFBCC4722ADC15 /* PrivacyInfo.xcprivacy */,
+				B554C94AD684362A5D820179 /* Frameworks */,
+				FC1F13FE0A64396DF33BEABE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CACC7F71FA2544554BA36CBF /* Voice */ = {
+			isa = PBXGroup;
+			children = (
+				A290DE3279B6D51CD5F08456 /* SpeechTranscriber.swift */,
+				AD74AEBA36F18521A2F01B40 /* VoicePlane.swift */,
+			);
+			path = Voice;
+			sourceTree = "<group>";
+		};
+		DCCC25F5EAB38678A216D681 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				64679CC25E47C72F7F2DE74E /* FrameDeltaFilter.swift */,
+				2EB8852AC903132E75469A48 /* SingleFlightLock.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		DD45E9C1DBF008BD613451C0 /* Bridge */ = {
+			isa = PBXGroup;
+			children = (
+				699E4F66774D5B5264D4E07A /* ModeBBridgeClient.swift */,
+			);
+			path = Bridge;
+			sourceTree = "<group>";
+		};
+		EECA3000619BC8E70768C57C /* OpenSkyUITests */ = {
+			isa = PBXGroup;
+			children = (
+				992C5B028B436BCE11A1B719 /* OnboardingConsentUITests.swift */,
+			);
+			path = OpenSkyUITests;
+			sourceTree = "<group>";
+		};
+		FC1F13FE0A64396DF33BEABE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B6EBFF877B2B9CE6E9FB7976 /* BroadcastUploadExtension.appex */,
+				CC9CBC1EBAF1CDA52AE2B902 /* OpenSky.app */,
+				FB6D17D9AEF4AEC2788CE111 /* OpenSkyTests.xctest */,
+				665D6809C941AF5132BDD63A /* OpenSkyUITests.xctest */,
+				5AC8F40CECB4190E9BCE574A /* SharingActivityExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FCDCCDBDBB1F9CB6E22280B9 /* OpenSkyTests */ = {
+			isa = PBXGroup;
+			children = (
+				BB49340633EBE95A3A6571D9 /* AppCopyTests.swift */,
+				775D82DAAF4072AFAB59A7A2 /* FrameDeltaFilterTests.swift */,
+				A386B37EBE823A1D66F9E831 /* ModeBBridgeClientTests.swift */,
+				FED59199E7BCD62D153F8F91 /* SingleFlightLockTests.swift */,
+			);
+			path = OpenSkyTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		46A0DBBD05FBD3C9220C27E6 /* SharingActivityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9312E519A3EC36E8736AEDB /* Build configuration list for PBXNativeTarget "SharingActivityExtension" */;
+			buildPhases = (
+				2BAB3CBBCDABB130EBBE1C73 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SharingActivityExtension;
+			packageProductDependencies = (
+			);
+			productName = SharingActivityExtension;
+			productReference = 5AC8F40CECB4190E9BCE574A /* SharingActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		4D6C75FD36B6030BFAA74764 /* OpenSkyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 619D7F3A1ECC1CF338177A7F /* Build configuration list for PBXNativeTarget "OpenSkyTests" */;
+			buildPhases = (
+				5F9D68AAAC831EA04B3E7FD7 /* Sources */,
+				CEB55F92D2F5D4DBEA6FDC50 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A2FA963476DE52F11FC0814B /* PBXTargetDependency */,
+			);
+			name = OpenSkyTests;
+			packageProductDependencies = (
+				08D6394BAC2431F9D83EA5DD /* OpenSkyCore */,
+			);
+			productName = OpenSkyTests;
+			productReference = FB6D17D9AEF4AEC2788CE111 /* OpenSkyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6D12F4FD8719900A526D6A18 /* OpenSkyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10F6177A37A56DB72461CB3 /* Build configuration list for PBXNativeTarget "OpenSkyUITests" */;
+			buildPhases = (
+				764F52136EB742E23F4A8BCE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4F6A8823F2C4FB639A5EB8D9 /* PBXTargetDependency */,
+			);
+			name = OpenSkyUITests;
+			packageProductDependencies = (
+			);
+			productName = OpenSkyUITests;
+			productReference = 665D6809C941AF5132BDD63A /* OpenSkyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		DFD537ED84F38227221954F9 /* OpenSky */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8BFAB77FBFE50ADAC77982C8 /* Build configuration list for PBXNativeTarget "OpenSky" */;
+			buildPhases = (
+				50039E3BB229E4025808BBFB /* Sources */,
+				75D970A2E7E858BA04E86393 /* Resources */,
+				3A9BE4737B744F7118C2FE3F /* Frameworks */,
+				80C5297ABBCE2E63AC5A1B3B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B50CA795AE55BD757B13EA88 /* PBXTargetDependency */,
+				AFAD109F96918208D3E9BE16 /* PBXTargetDependency */,
+			);
+			name = OpenSky;
+			packageProductDependencies = (
+				D2ADC07C8C9DEF318CBAE045 /* OpenSkyCore */,
+			);
+			productName = OpenSky;
+			productReference = CC9CBC1EBAF1CDA52AE2B902 /* OpenSky.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EF3B998A962AC3828D08A201 /* BroadcastUploadExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4B19E2E55979DFE08353263C /* Build configuration list for PBXNativeTarget "BroadcastUploadExtension" */;
+			buildPhases = (
+				740E81C5A6AA6D953F471A69 /* Sources */,
+				FE833C8E3D575958284C2641 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BroadcastUploadExtension;
+			packageProductDependencies = (
+			);
+			productName = BroadcastUploadExtension;
+			productReference = B6EBFF877B2B9CE6E9FB7976 /* BroadcastUploadExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5D15138552DE5EA72CA7C2DE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					6D12F4FD8719900A526D6A18 = {
+						TestTargetID = DFD537ED84F38227221954F9;
+					};
+					DFD537ED84F38227221954F9 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 74C205A423322273ACDD5872 /* Build configuration list for PBXProject "OpenSky" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C2B53D752F6C2E76F948E286;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				86D3BD98D30965316D3770F8 /* XCLocalSwiftPackageReference "Packages/OpenSkyCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FC1F13FE0A64396DF33BEABE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DFD537ED84F38227221954F9 /* OpenSky */,
+				46A0DBBD05FBD3C9220C27E6 /* SharingActivityExtension */,
+				EF3B998A962AC3828D08A201 /* BroadcastUploadExtension */,
+				4D6C75FD36B6030BFAA74764 /* OpenSkyTests */,
+				6D12F4FD8719900A526D6A18 /* OpenSkyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		75D970A2E7E858BA04E86393 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB77F793C64A8DFB3980EA0F /* Assets.xcassets in Resources */,
+				A14E151BF78F99731A0118F1 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2BAB3CBBCDABB130EBBE1C73 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D82B3D01CF782D77EB4FB3C /* SharingActivityAttributes.swift in Sources */,
+				62AAB2D460C5BD9AC84CFB15 /* SharingActivityWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		50039E3BB229E4025808BBFB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3533174AE95022892CC4CDF6 /* AIDataUseView.swift in Sources */,
+				41BC1523999EF18C127204BF /* AppCopy.swift in Sources */,
+				9AADA6E078767A1BC3FDE730 /* AppModel.swift in Sources */,
+				5D567ACFF1241EFE95162E8A /* AppRoute.swift in Sources */,
+				C084EFC516C8D80F89BF1FA7 /* BroadcastCaptureCoordinator.swift in Sources */,
+				60C405FAF6944A1CAAB70287 /* BrowserAgentView.swift in Sources */,
+				6A640381F896E829F5E104F1 /* CapturePlane.swift in Sources */,
+				7928A79A095EA4E00CCF3281 /* ConsentGateView.swift in Sources */,
+				A8BA5921535B40C6FEBDA456 /* ConsentStore.swift in Sources */,
+				C342FC05543519C27417BC01 /* CreditStore.swift in Sources */,
+				3F9C100CCB19236D6B5B455F /* CreditsView.swift in Sources */,
+				663C5F4835C74AB532987A14 /* DestructiveConfirmationSheet.swift in Sources */,
+				179CFB0CBE223F771967B844 /* FailoverBannerView.swift in Sources */,
+				034D03B88EB735355290D639 /* FrameDeltaFilter.swift in Sources */,
+				9DE4EA728B2B736CEE75094E /* GatewayFactory.swift in Sources */,
+				FEDF6FAB6E2FF78DD458C793 /* IdleView.swift in Sources */,
+				D2A19900ABFFB3FEC6C1E275 /* LocalCommandExecutor.swift in Sources */,
+				A4D5DB1A5BFC64618A86A2AB /* ModeBBridgeClient.swift in Sources */,
+				430B3F1F7E90A94F964CF4BA /* ModeBSettingsView.swift in Sources */,
+				2D03A197578424E09C1F2A82 /* OfflineBanner.swift in Sources */,
+				38243CDC525496EBF7A62616 /* OnboardingView.swift in Sources */,
+				13C7C374AF39035B530BCEEA /* OpenSkyApp.swift in Sources */,
+				1EA92AD9B2578B208694700D /* PermissionsView.swift in Sources */,
+				C832C24ECBF07AD361A98A80 /* RootView.swift in Sources */,
+				018DC0A60C14A7F64695D2DD /* ScreenCaptureKitCapture.swift in Sources */,
+				D7F6674EB3640FF3B11A05B8 /* SecureKeychainStore.swift in Sources */,
+				F3B308BC171FFA39BEC041C3 /* SessionController.swift in Sources */,
+				820C25B9AFC0399013772C91 /* SessionView.swift in Sources */,
+				76CBC1A80A52064FF43906B2 /* SettingsView.swift in Sources */,
+				42DE35730B389F2084B25AFC /* SharingActivityAttributes.swift in Sources */,
+				C59665A7022E793993FBE9A6 /* SharingActivityController.swift in Sources */,
+				1FFC30CBBDA4AC475482E13E /* SingleFlightLock.swift in Sources */,
+				2775ABB169EC2AF813311FBC /* SpeechTranscriber.swift in Sources */,
+				02160A501ADF60AB29B0BD6D /* VoicePlane.swift in Sources */,
+				3ADB872D855B3D7FEE5A8182 /* WebViewActuator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5F9D68AAAC831EA04B3E7FD7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5E0BB46C40745AF4BB31EA2 /* AppCopyTests.swift in Sources */,
+				2114B36585E5B00149EB0A36 /* FrameDeltaFilterTests.swift in Sources */,
+				FF9E7BD5A075069C2E5E1F95 /* ModeBBridgeClientTests.swift in Sources */,
+				3D3D07AC905FCB0AD10BC4C4 /* SingleFlightLockTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		740E81C5A6AA6D953F471A69 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3279797C2594B2D01B6B33BC /* FrameDeltaFilter.swift in Sources */,
+				8C8D01DED966B885A4CBCA28 /* SampleHandler.swift in Sources */,
+				D38829DE1EC66A3E350D0EF1 /* SingleFlightLock.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		764F52136EB742E23F4A8BCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88A753B9569E8D0E3D429E76 /* OnboardingConsentUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4F6A8823F2C4FB639A5EB8D9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DFD537ED84F38227221954F9 /* OpenSky */;
+			targetProxy = E4CE0E2D9C944BE644F7EDB7 /* PBXContainerItemProxy */;
+		};
+		A2FA963476DE52F11FC0814B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DFD537ED84F38227221954F9 /* OpenSky */;
+			targetProxy = 66485AFDD18E6B96B4C57F8F /* PBXContainerItemProxy */;
+		};
+		AFAD109F96918208D3E9BE16 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EF3B998A962AC3828D08A201 /* BroadcastUploadExtension */;
+			targetProxy = 36EE55A599189AEB0235E4D5 /* PBXContainerItemProxy */;
+		};
+		B50CA795AE55BD757B13EA88 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 46A0DBBD05FBD3C9220C27E6 /* SharingActivityExtension */;
+			targetProxy = 90F2F2115F5A7773821666BB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		055A03CDD553C236F290765D /* AppStore-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.tests;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG APPSTORE_EDITION";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenSky.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OpenSky";
+			};
+			name = "AppStore-Debug";
+		};
+		151E57776AE848107223C2F6 /* OpenSource-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SharingActivityExtension/SharingActivity.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SharingActivityExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.SharingActivity;
+				PRODUCT_NAME = SharingActivityExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "OpenSource-Debug";
+		};
+		1A4CA7EC13BD6BFE44FE463D /* OpenSource-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.tests;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = OPENSOURCE_EDITION;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenSky.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OpenSky";
+			};
+			name = "OpenSource-Release";
+		};
+		2012CCE0D6664815F5FE7DCC /* AppStore-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SharingActivityExtension/SharingActivity.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SharingActivityExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.appstore.SharingActivity;
+				PRODUCT_NAME = SharingActivityExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "AppStore-Release";
+		};
+		26FFE77D6932DCA8D6401601 /* OpenSource-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "OpenSource-Debug";
+		};
+		312A8FFCCB32E1B669FCEB31 /* OpenSource-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = BroadcastUploadExtension/BroadcastUpload.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BroadcastUploadExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.BroadcastUpload;
+				PRODUCT_NAME = BroadcastUploadExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "OpenSource-Release";
+		};
+		35B1817BDB935CC16B0EE760 /* AppStore-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OpenSky;
+			};
+			name = "AppStore-Debug";
+		};
+		3718D5B317A90B96B12FE4BC /* AppStore-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SharingActivityExtension/SharingActivity.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SharingActivityExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.appstore.SharingActivity;
+				PRODUCT_NAME = SharingActivityExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "AppStore-Debug";
+		};
+		3C133F9BD5C6DB12F7438A23 /* AppStore-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = BroadcastUploadExtension/BroadcastUpload.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BroadcastUploadExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.appstore.BroadcastUpload;
+				PRODUCT_NAME = BroadcastUploadExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "AppStore-Release";
+		};
+		51F55420F6E128951165A10C /* OpenSource-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/OpenSky.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app;
+				PRODUCT_NAME = OpenSky;
+				SDKROOT = iphoneos;
+				SUPPORTS_LIVE_ACTIVITIES = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG OPENSOURCE_EDITION";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "OpenSource-Debug";
+		};
+		7343A1AC06F69D9532A60956 /* AppStore-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/OpenSky.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.appstore;
+				PRODUCT_NAME = OpenSky;
+				SDKROOT = iphoneos;
+				SUPPORTS_LIVE_ACTIVITIES = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = APPSTORE_EDITION;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "AppStore-Release";
+		};
+		7D04745D2AD63635B4CEBD51 /* AppStore-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "AppStore-Debug";
+		};
+		7E54B9F74AB5CBF73EA37388 /* OpenSource-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OpenSky;
+			};
+			name = "OpenSource-Release";
+		};
+		7F6D8FBA89DC2E8E203190EC /* AppStore-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = BroadcastUploadExtension/BroadcastUpload.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BroadcastUploadExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.appstore.BroadcastUpload;
+				PRODUCT_NAME = BroadcastUploadExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "AppStore-Debug";
+		};
+		8700453CB4F8904C08DDAD7B /* AppStore-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.tests;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = APPSTORE_EDITION;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenSky.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OpenSky";
+			};
+			name = "AppStore-Release";
+		};
+		AD9AF9E5BC80C9043A8A56D0 /* AppStore-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/OpenSky.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.appstore;
+				PRODUCT_NAME = OpenSky;
+				SDKROOT = iphoneos;
+				SUPPORTS_LIVE_ACTIVITIES = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG APPSTORE_EDITION";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "AppStore-Debug";
+		};
+		BC80D1B07871F50D9932CE21 /* OpenSource-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OpenSky;
+			};
+			name = "OpenSource-Debug";
+		};
+		C8B2A0886A2E0ADB8CE127C9 /* OpenSource-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/OpenSky.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app;
+				PRODUCT_NAME = OpenSky;
+				SDKROOT = iphoneos;
+				SUPPORTS_LIVE_ACTIVITIES = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = OPENSOURCE_EDITION;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "OpenSource-Release";
+		};
+		CD5D58312344552469B7F836 /* OpenSource-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.tests;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG OPENSOURCE_EDITION";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenSky.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OpenSky";
+			};
+			name = "OpenSource-Debug";
+		};
+		E0B8378DA9C8E95608B7847B /* OpenSource-Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = BroadcastUploadExtension/BroadcastUpload.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BroadcastUploadExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.BroadcastUpload;
+				PRODUCT_NAME = BroadcastUploadExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "OpenSource-Debug";
+		};
+		EE7BFE16C11D244E3C12C805 /* OpenSource-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "OpenSource-Release";
+		};
+		EFF8BF6E53854DB5F3FD7DF3 /* OpenSource-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SharingActivityExtension/SharingActivity.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SharingActivityExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.SharingActivity;
+				PRODUCT_NAME = SharingActivityExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "OpenSource-Release";
+		};
+		F34286FBC78D9BA0F626966F /* AppStore-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.opensky.app.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OpenSky;
+			};
+			name = "AppStore-Release";
+		};
+		FE5BC384852A17B5137AA4C4 /* AppStore-Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "AppStore-Release";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4B19E2E55979DFE08353263C /* Build configuration list for PBXNativeTarget "BroadcastUploadExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F6D8FBA89DC2E8E203190EC /* AppStore-Debug */,
+				3C133F9BD5C6DB12F7438A23 /* AppStore-Release */,
+				E0B8378DA9C8E95608B7847B /* OpenSource-Debug */,
+				312A8FFCCB32E1B669FCEB31 /* OpenSource-Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "OpenSource-Debug";
+		};
+		619D7F3A1ECC1CF338177A7F /* Build configuration list for PBXNativeTarget "OpenSkyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				055A03CDD553C236F290765D /* AppStore-Debug */,
+				8700453CB4F8904C08DDAD7B /* AppStore-Release */,
+				CD5D58312344552469B7F836 /* OpenSource-Debug */,
+				1A4CA7EC13BD6BFE44FE463D /* OpenSource-Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "OpenSource-Debug";
+		};
+		74C205A423322273ACDD5872 /* Build configuration list for PBXProject "OpenSky" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D04745D2AD63635B4CEBD51 /* AppStore-Debug */,
+				FE5BC384852A17B5137AA4C4 /* AppStore-Release */,
+				26FFE77D6932DCA8D6401601 /* OpenSource-Debug */,
+				EE7BFE16C11D244E3C12C805 /* OpenSource-Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "OpenSource-Debug";
+		};
+		8BFAB77FBFE50ADAC77982C8 /* Build configuration list for PBXNativeTarget "OpenSky" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD9AF9E5BC80C9043A8A56D0 /* AppStore-Debug */,
+				7343A1AC06F69D9532A60956 /* AppStore-Release */,
+				51F55420F6E128951165A10C /* OpenSource-Debug */,
+				C8B2A0886A2E0ADB8CE127C9 /* OpenSource-Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "OpenSource-Debug";
+		};
+		A9312E519A3EC36E8736AEDB /* Build configuration list for PBXNativeTarget "SharingActivityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3718D5B317A90B96B12FE4BC /* AppStore-Debug */,
+				2012CCE0D6664815F5FE7DCC /* AppStore-Release */,
+				151E57776AE848107223C2F6 /* OpenSource-Debug */,
+				EFF8BF6E53854DB5F3FD7DF3 /* OpenSource-Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "OpenSource-Debug";
+		};
+		B10F6177A37A56DB72461CB3 /* Build configuration list for PBXNativeTarget "OpenSkyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35B1817BDB935CC16B0EE760 /* AppStore-Debug */,
+				F34286FBC78D9BA0F626966F /* AppStore-Release */,
+				BC80D1B07871F50D9932CE21 /* OpenSource-Debug */,
+				7E54B9F74AB5CBF73EA37388 /* OpenSource-Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "OpenSource-Debug";
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		86D3BD98D30965316D3770F8 /* XCLocalSwiftPackageReference "Packages/OpenSkyCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/OpenSkyCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		08D6394BAC2431F9D83EA5DD /* OpenSkyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenSkyCore;
+		};
+		D2ADC07C8C9DEF318CBAE045 /* OpenSkyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenSkyCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5D15138552DE5EA72CA7C2DE /* Project object */;
+}

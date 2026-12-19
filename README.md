@@ -6,14 +6,14 @@ It stays inside the stock iOS sandbox. It guides you in other apps, acts inside 
 
 ## Status
 
-Stage 0-2 foundation. **There is no Xcode project and no app binary yet.**
+Stages 0–9 Simulator scaffold. Xcode project: `ios/OpenSky.xcodeproj` (schemes `OpenSky-OpenSource` and `OpenSky-AppStore`). Stage 10 submission is not started. See `docs/morning-handoff.md` for what was actually run versus device/owner blockers.
 
 | Stage | What | State |
 |---|---|---|
-| 0 | Evidence audit of `saadkamal/opensky` | Documents in `docs/` |
-| 1 | Repo scaffold, canonical spec, UX brief, mock inference gateway | In this branch |
-| 2 | `OpenSkyCore` pure-Swift package and unit tests | Written; needs `swift test` on macOS |
-| 3+ | App shell, voice, capture, actuation, live providers, App Store edition | Not started |
+| 0–2 | Evidence, scaffold, mock gateway, OpenSkyCore | Done (macOS `swift test` + mock tests) |
+| 3 | Xcode app shell, onboarding, consent, dual edition | Done (Simulator) |
+| 4–9 | Voice, capture, Mode A, mock providers, Mode B client, StoreKit stubs | Partial / Simulator-verified; see handoff |
+| 10 | TestFlight / App Store | Not started |
 
 Model names, prices, endpoints and iOS 26/27 API claims in this repo come from the owner's design brief and have not been verified against live services or SDKs. See section 11 of the spec.
 
@@ -56,7 +56,7 @@ No test contacts a live provider or spends API credits. Keep it that way.
 
 - `initial-state` is the untouched baseline. Never commit to it.
 - No direct pushes to `main`. Work on a feature branch and open a pull request.
-- Current work: `feat/stage-0-to-2-foundation`.
+- Current work: feature branches via PR; do not push to `main`.
 
 ## License and attribution
 

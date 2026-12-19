@@ -1,0 +1,218 @@
+name: OpenSky
+options:
+  bundleIdPrefix: ai.opensky
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  defaultConfig: OpenSource-Debug
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    CLANG_ENABLE_MODULES: YES
+packages:
+  OpenSkyCore:
+    path: Packages/OpenSkyCore
+configs:
+  OpenSource-Debug: debug
+  OpenSource-Release: release
+  AppStore-Debug: debug
+  AppStore-Release: release
+schemes:
+  OpenSky-OpenSource:
+    build:
+      targets:
+        OpenSky: all
+        SharingActivityExtension: all
+        BroadcastUploadExtension: all
+        OpenSkyTests: [test]
+        OpenSkyUITests: [test]
+    run:
+      config: OpenSource-Debug
+    test:
+      config: OpenSource-Debug
+      targets:
+        - OpenSkyTests
+        - OpenSkyUITests
+    profile:
+      config: OpenSource-Release
+    analyze:
+      config: OpenSource-Debug
+    archive:
+      config: OpenSource-Release
+  OpenSky-AppStore:
+    build:
+      targets:
+        OpenSky: all
+        SharingActivityExtension: all
+        BroadcastUploadExtension: all
+        OpenSkyTests: [test]
+        OpenSkyUITests: [test]
+    run:
+      config: AppStore-Debug
+    test:
+      config: AppStore-Debug
+      targets:
+        - OpenSkyTests
+        - OpenSkyUITests
+    profile:
+      config: AppStore-Release
+    analyze:
+      config: AppStore-Debug
+    archive:
+      config: AppStore-Release
+targets:
+  OpenSky:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+        excludes:
+          - "**/.DS_Store"
+      - path: PrivacyInfo.xcprivacy
+        buildPhase: resources
+    dependencies:
+      - package: OpenSkyCore
+        product: OpenSkyCore
+      - target: SharingActivityExtension
+        embed: true
+      - target: BroadcastUploadExtension
+        embed: true
+      - sdk: Speech.framework
+      - sdk: AVFoundation.framework
+      - sdk: WebKit.framework
+      - sdk: ActivityKit.framework
+      - sdk: WidgetKit.framework
+      - sdk: ReplayKit.framework
+      - sdk: Network.framework
+      - sdk: StoreKit.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.app
+        PRODUCT_NAME: OpenSky
+        INFOPLIST_FILE: App/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: "0.3.0"
+        CODE_SIGN_ENTITLEMENTS: App/OpenSky.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_STYLE: Automatic
+        SUPPORTS_LIVE_ACTIVITIES: YES
+        SWIFT_STRICT_CONCURRENCY: complete
+      configs:
+        OpenSource-Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG OPENSOURCE_EDITION"
+        OpenSource-Release:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "OPENSOURCE_EDITION"
+        AppStore-Debug:
+          PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.appstore
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG APPSTORE_EDITION"
+        AppStore-Release:
+          PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.appstore
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "APPSTORE_EDITION"
+  SharingActivityExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: SharingActivityExtension
+      - path: App/LiveActivity/SharingActivityAttributes.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.app.SharingActivity
+        PRODUCT_NAME: SharingActivityExtension
+        INFOPLIST_FILE: SharingActivityExtension/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: "0.3.0"
+        CODE_SIGN_ENTITLEMENTS: SharingActivityExtension/SharingActivity.entitlements
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+        SWIFT_STRICT_CONCURRENCY: complete
+      configs:
+        OpenSource-Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG"
+        OpenSource-Release:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: ""
+        AppStore-Debug:
+          PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.appstore.SharingActivity
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG"
+        AppStore-Release:
+          PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.appstore.SharingActivity
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: ""
+  BroadcastUploadExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: BroadcastUploadExtension
+      - path: App/Capture/FrameDeltaFilter.swift
+      - path: App/Capture/SingleFlightLock.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.app.BroadcastUpload
+        PRODUCT_NAME: BroadcastUploadExtension
+        INFOPLIST_FILE: BroadcastUploadExtension/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: "0.3.0"
+        CODE_SIGN_ENTITLEMENTS: BroadcastUploadExtension/BroadcastUpload.entitlements
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+        SWIFT_STRICT_CONCURRENCY: complete
+        APPLICATION_EXTENSION_API_ONLY: YES
+      configs:
+        OpenSource-Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG"
+        OpenSource-Release:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: ""
+        AppStore-Debug:
+          PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.appstore.BroadcastUpload
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG"
+        AppStore-Release:
+          PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.appstore.BroadcastUpload
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: ""
+    dependencies:
+      - sdk: ReplayKit.framework
+      - sdk: VideoToolbox.framework
+      - sdk: CoreMedia.framework
+      - sdk: CoreVideo.framework
+  OpenSkyTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: OpenSkyTests
+    dependencies:
+      - target: OpenSky
+      - package: OpenSkyCore
+        product: OpenSkyCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.app.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/OpenSky.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OpenSky"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        SWIFT_STRICT_CONCURRENCY: complete
+      configs:
+        OpenSource-Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG OPENSOURCE_EDITION"
+        OpenSource-Release:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "OPENSOURCE_EDITION"
+        AppStore-Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG APPSTORE_EDITION"
+        AppStore-Release:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "APPSTORE_EDITION"
+  OpenSkyUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: OpenSkyUITests
+    dependencies:
+      - target: OpenSky
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.opensky.app.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: OpenSky

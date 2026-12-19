@@ -2,7 +2,7 @@
 
 Pure-Swift core of the iOS agent: command parsing, session epoch, action guard, tiered inference gateway and compliance config. Swift 6 language mode, strict concurrency, zero third-party dependencies. The library imports Foundation only (plus `FoundationNetworking` on Linux for `URLSessionTransport`): no UIKit, SwiftUI, WebKit, AppIntents, Security or CryptoKit.
 
-**Status: written and hand-linted on Linux. It has not been compiled and the tests have not been run.** The first `swift build` and `swift test` on macOS are pending.
+**Status: compiles and passes `swift test` on macOS** (OpenSource default and `OPENSKY_EDITION=appstore`). The iOS app bootstraps `Edition.current` at launch because Xcode does not forward edition env into this package.
 
 ## Module map
 

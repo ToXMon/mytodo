@@ -4,7 +4,7 @@ Status: canonical. This document supersedes every exploratory brief, chat transc
 
 Product name: not settled. The repository is `toxmon/mytodo` (a repurposed repo name) and the Swift package is `OpenSkyCore`. This spec says "the app".
 
-Last updated: 2026-12-17 (Stage 0-2 foundation).
+Last updated: 2026-12-18 (Stages 3–9 Simulator scaffold).
 
 ## How to use this spec
 
@@ -246,17 +246,17 @@ The split is compile-time: code for the other edition's payment and key UI is no
 
 | Stage | Scope | Status |
 |---|---|---|
-| 0 | Evidence audit of `saadkamal/opensky`: `docs/evidence-ledger.md`, `docs/reconstruction-handoff.md` | In this branch |
-| 1 | Repo scaffold, this spec, UX brief, agent instructions, mock gateway and its tests | In this branch |
-| 2 | `OpenSkyCore` Swift package: CommandParser, SessionEpoch, ActionGuard, InferenceGateway, providers, TieredRouter, ComplianceConfig, unit tests | In this branch; `swift test` on macOS still required |
-| 3 | Xcode project, app shell, onboarding, consent gate, both build configurations | Not started |
-| 4 | Voice plane: SpeechAnalyzer, 260 ms endpointing, WhisperKit fallback | Not started |
-| 5 | Capture plane: iOS 27 ScreenCaptureKit path, iOS 26 broadcast extension, delta filter, single-flight lock | Not started |
-| 6 | Mode A actuation: WKWebView agent, App Intents, Live Activity, destructive confirmation sheet | Not started |
-| 7 | Live provider integration behind the consent gate, telemetry, failover banner | Not started |
-| 8 | Mode B bridge client | Not started |
-| 9 | `APPSTORE_EDITION`: StoreKit, backend proxy, account deletion | Not started |
-| 10 | TestFlight and App Store submission | Not started |
+| 0 | Evidence audit of `saadkamal/opensky`: `docs/evidence-ledger.md`, `docs/reconstruction-handoff.md` | Done |
+| 1 | Repo scaffold, this spec, UX brief, agent instructions, mock gateway and its tests | Done |
+| 2 | `OpenSkyCore` Swift package: CommandParser, SessionEpoch, ActionGuard, InferenceGateway, providers, TieredRouter, ComplianceConfig, unit tests | Done (`swift test` on macOS) |
+| 3 | Xcode project, app shell, onboarding, consent gate, both build configurations | Done (Simulator) |
+| 4 | Voice plane: SpeechAnalyzer, 260 ms endpointing, WhisperKit fallback | Partial (on-device SFSpeechRecognizer + endpointing; WhisperKit opt-in only) |
+| 5 | Capture plane: iOS 27 ScreenCaptureKit path, iOS 26 broadcast extension, delta filter, single-flight lock | Partial (filters + extension scaffold; device capture unverified) |
+| 6 | Mode A actuation: WKWebView agent, App Intents, Live Activity, destructive confirmation sheet | Done (Simulator) |
+| 7 | Live provider integration behind the consent gate, telemetry, failover banner | Partial (mock gateway only; no live credits) |
+| 8 | Mode B bridge client | Partial (client + plaintext refusal; no desktop host) |
+| 9 | `APPSTORE_EDITION`: StoreKit, backend proxy, account deletion | Partial (StoreKit + deletion stubs; no backend) |
+| 10 | TestFlight and App Store submission | Not started (out of scope for unattended agents) |
 
 Stages 3 to 10 are a proposed ordering, not an owner decision. The brief defines only stages 0 to 2.
 
