@@ -3,10 +3,12 @@ import Foundation
 import PackageDescription
 
 // Edition switch (App Store Guideline 3.1.1 dual track).
-// Default build = OPENSOURCE_EDITION. To build the App Store edition:
+// Default package build = OPENSOURCE_EDITION (for `swift test` and the
+// open-source app scheme). App Store app builds still set APPSTORE_EDITION on
+// the app target and call `Edition.bootstrap(.appStore)` at launch because
+// Xcode does not forward shell env into local package compilation.
+// Package-level `swift test` with the App Store flag:
 //   OPENSKY_EDITION=appstore swift test
-//   OPENSKY_EDITION=appstore xcodebuild ...
-// Exactly one of the two conditions is ever defined.
 let isAppStore = ProcessInfo.processInfo.environment["OPENSKY_EDITION"] == "appstore"
 let editionSettings: [SwiftSetting] = [
     .define(isAppStore ? "APPSTORE_EDITION" : "OPENSOURCE_EDITION")

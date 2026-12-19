@@ -4,19 +4,38 @@ import Foundation
 
 // MARK: - Editions
 
-/// The edition is chosen at compile time by the `APPSTORE_EDITION` /
-/// `OPENSOURCE_EDITION` conditions set in Package.swift. The default build is
-/// the open-source edition; build with `OPENSKY_EDITION=appstore` to flip it.
+/// The shipping edition. The app target chooses it at launch from its own
+/// `APPSTORE_EDITION` / `OPENSOURCE_EDITION` compile flags via `bootstrap(_:)`.
+/// OpenSkyCore itself is built once; edition-gated UI and StoreKit live in the app.
 public enum Edition: String, Sendable, Equatable, CaseIterable {
     case appStore
     case openSource
 
-    public static var current: Edition {
+    private static let lock = NSLock()
+    // Locked around every read/write; `nonisolated(unsafe)` satisfies Swift 6.
+    nonisolated(unsafe) private static var _current: Edition = {
         #if APPSTORE_EDITION
         return .appStore
+        #elseif OPENSOURCE_EDITION
+        return .openSource
         #else
         return .openSource
         #endif
+    }()
+
+    public static var current: Edition {
+        lock.lock()
+        defer { lock.unlock() }
+        return _current
+    }
+
+    /// Call once from the app entry point so `Edition.current` matches the app
+    /// target's compile-time edition, even when the package was built without
+    /// those flags (Xcode does not forward them into local Swift packages).
+    public static func bootstrap(_ edition: Edition) {
+        lock.lock()
+        _current = edition
+        lock.unlock()
     }
 }
 
@@ -184,9 +203,10 @@ public struct MissingAPIKeyError: Error, Equatable, Sendable {
     public let provider: ProviderID
 }
 
-#if !APPSTORE_EDITION
-/// BYOK: reads the user's own keys from the Keychain. Compiled out of the
-/// App Store edition, which has no raw third-party key entry.
+/// BYOK: reads the user's own keys from the Keychain. The App Store app target
+/// must not present key-entry UI (CMP-05); it uses a proxy key provider instead.
+/// The type stays in the package so a single OpenSkyCore binary works for both
+/// app schemes (Xcode does not rebuild the package per edition flag).
 public struct KeychainAPIKeyProvider: APIKeyProvider {
     private let store: any KeychainStore
 
@@ -208,4 +228,3 @@ public struct KeychainAPIKeyProvider: APIKeyProvider {
         return key
     }
 }
-#endif
